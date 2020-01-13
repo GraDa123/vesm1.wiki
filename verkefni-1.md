@@ -9,3 +9,5 @@
   fyrir innstungunar.
 
 * Siðan endaði ég á að nota sömu teikningu og breyta henni í lok og ég gerði siðan göt á lokið.
+
+![](https://github.com/GraDa123/vesm1/blob/master/hulstur.PNG)
