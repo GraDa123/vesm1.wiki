@@ -12,4 +12,6 @@
 
 * https://www.tinkercad.com/things/jZwDjDmk7P5-amazing-wolt/edit
 
+* https://github.com/GraDa123/vesm1/blob/master/Amazing%20Wolt.stl
+
 ![](https://github.com/GraDa123/vesm1/blob/master/hulstur.PNG)
